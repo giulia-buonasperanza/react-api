@@ -14,23 +14,25 @@
  }*/
 
 
-function CardAttori({attrici}) {
+function CardAttori({ attrici }) {
     return (
-        <div className="card col-4">
+        <div className="card card-attrice h-100">
             <div>
-                <img src={attrici.image} alt={attrici.name} className="card-img-top" />
+                <img src={attrici.image} alt={attrici.name} className="img-attrice card-img-top" />
             </div>
-            <div className="card-body">
-                <h5 className="card-title">{attrici.name}</h5>
+            <div className="card-body d-flex flex-column">
+                <h5 className="card-title nome-attrice">{attrici.name}</h5>
                 <p><strong>Anno di Nascita:</strong>{attrici.birth_year}</p>
                 <p><strong>Nazionalità:</strong>{attrici.nationality}</p>
-                <p><strong>Biografia:</strong>{attrici.biography}</p>
-                <p><strong>Riconoscimenti:</strong></p>
-                <ul>
-                    {attrici.awards.map((award, id) => (
-                        <li key={id}>{award}</li>
-                    ))}
-                </ul>
+                <p className="bio"><strong>Biografia:</strong>{attrici.biography}</p>
+                <div className="mt-2">
+                    <p className="awards"><strong>Riconoscimenti:</strong></p>
+                    <ul>
+                        {attrici.awards.map((award, id) => (
+                            <li key={id}>{award}</li>
+                        ))}
+                    </ul>
+                </div>
             </div>
         </div>
     )
