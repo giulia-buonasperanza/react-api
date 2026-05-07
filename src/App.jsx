@@ -26,7 +26,7 @@ function App() {
       <div className='row'>
         {listaAttrici.map((attrici) => (
           <div className="card col-4" key={attrici.id}>
-            <CardAttori />
+            <CardAttori attrici={attrici}/>
           </div>
         ))}
       </div>

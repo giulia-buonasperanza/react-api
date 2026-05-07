@@ -14,7 +14,7 @@
  }*/
 
 
-function CardAttori(attrici) {
+function CardAttori({attrici}) {
     return (
         <div className="card col-4">
             <div>
